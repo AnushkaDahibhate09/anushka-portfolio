@@ -1,569 +1,291 @@
+
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Anushka Avinash Dahibhate | AI / ML &amp; Python Portfolio</title>
-  <meta
-    name="description"
-    content="Technical portfolio of Anushka Avinash Dahibhate — AI / ML Intern building Python, Machine Learning, NLP, and Generative AI projects."
-  />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
-    rel="stylesheet"
-  />
-
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0c1110">
+  <title>Anushka Dahibhate | AI/ML Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- ========== TOP NAVIGATION ========== -->
+
+  <div class="cursor-glow"></div>
+
   <header class="navbar">
-    <div class="container nav-inner">
-      <a href="#top" class="brand">
-        <span class="brand-mark">AD</span>
-        <span>Anushka Dahibhate</span>
-      </a>
-
-      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
-        <a href="#overview">Overview</a>
-        <a href="#projects">Projects</a>
-        <a href="#background">Experience &amp; Education</a>
-        <a href="#achievements">Achievements</a>
-        <a href="#contact">Contact</a>
-      </nav>
-
-      <div class="nav-actions">
-        <button id="themeToggle" class="icon-btn" aria-label="Toggle dark or light theme" title="Switch Theme">
-          ☾
-        </button>
-        <a href="#contact" class="btn btn-primary btn-sm">Get in Touch</a>
-        <button id="menuToggle" class="icon-btn mobile-only" aria-label="Toggle navigation menu" aria-expanded="false">
-          ☰
-        </button>
-      </div>
-    </div>
+    <a href="#" class="logo">ANUSHKA<span>.</span></a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#work">Projects</a>
+      <a href="#experience">Experience</a>
+    </nav>
+    <a href="#contact" class="nav-contact">LET'S CONNECT ↗</a>
   </header>
 
-  <main id="top">
-    <!-- ========== PROFILE BANNER + BENTO METRICS ========== -->
+  <main>
     <section class="hero">
-      <div class="container">
-        <div class="profile-banner">
-          <div class="avatar-box">
-            <img
-              src="photo.jpg"
-              alt="Anushka Avinash Dahibhate"
-              class="avatar-img"
-              onerror="this.style.display='none'; document.getElementById('photoFallback').style.display='flex';"
-            />
-            <div id="photoFallback" class="avatar-fallback" style="display: none;">AD</div>
-          </div>
-
-          <div class="profile-main">
-            <div class="badge-row">
-              <span class="status-pill"><span class="dot"></span> Open to AI / ML, Data Science &amp; Python Internships</span>
-              <span class="loc-pill">Pune, Maharashtra</span>
-            </div>
-            <h1>Anushka Avinash Dahibhate</h1>
-            <p class="hero-role">AI / ML Intern · Python · Machine Learning · Generative AI</p>
-            <p class="hero-bio">
-              B.Com (Computer Applications) student (Expected 2027) building machine learning and
-              LLM projects in Python — from scikit-learn classifiers and multi-model benchmarks
-              to conditional LangChain + Groq API chatbots in Streamlit.
-            </p>
-          </div>
-
-          <div class="profile-actions">
-            <a href="#projects" class="btn btn-primary">Explore Projects</a>
-            <div class="social-row">
-              <a href="https://github.com/AnushkaDahibhate09" target="_blank" rel="noreferrer" class="social-chip">GitHub</a>
-              <a href="https://www.linkedin.com/in/anushka-dahibhate-76664b43b" target="_blank" rel="noreferrer" class="social-chip">LinkedIn</a>
-              <a href="mailto:anushkadahibhate01@gmail.com" class="social-chip">Email</a>
-            </div>
-          </div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> AI / ML INTERN · PUNE, INDIA</p>
+        <h1>Curious by<br>nature. <em>Technical</em><br>by design.</h1>
+        <p class="hero-description">
+          I'm Anushka — an AI/ML enthusiast building with Python,
+          machine learning and Generative AI. I enjoy turning
+          complex ideas into practical digital experiences.
+        </p>
+        <div class="hero-actions">
+          <a href="#work" class="primary-button">EXPLORE MY WORK ↗</a>
+          <a href="#contact" class="text-link">GET IN TOUCH</a>
         </div>
+        <div class="hero-meta">
+          <span>PYTHON</span><span>·</span>
+          <span>MACHINE LEARNING</span><span>·</span>
+          <span>GENAI</span>
+        </div>
+      </div>
 
-        <!-- 4-Column Bento Metrics Strip -->
-        <div class="bento-metrics">
-          <div class="metric-tile">
-            <span class="mono-label">ACADEMICS</span>
-            <strong>8.5 / 10</strong>
-            <p>B.Com (CA) · Pune University</p>
-          </div>
-          <div class="metric-tile">
-            <span class="mono-label">BEST MODEL</span>
-            <strong>95.3% Acc</strong>
-            <p>SMS Spam Classifier · 100% Precision</p>
-          </div>
-          <div class="metric-tile">
-            <span class="mono-label">CURRENT TRAINING</span>
-            <strong>GenAI &amp; Agents</strong>
-            <p>MindlyftAI Course (Ongoing)</p>
-          </div>
-          <div class="metric-tile">
-            <span class="mono-label">LEADERSHIP</span>
-            <strong>500+ Students</strong>
-            <p>Founder, The Nritya House (1.5 yrs)</p>
-          </div>
+      <div class="hero-visual">
+        <div class="portrait-frame">
+          <img src="photo.jpg" alt="Anushka Dahibhate">
+        </div>
+        <div class="portrait-caption">
+          <span>01 / THE PERSON BEHIND THE CODE</span>
+          <span>ANUSHKA DAHIBHATE</span>
+        </div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <span class="floating-mark">✳</span>
+      </div>
+
+      <div class="hero-index">PORTFOLIO — 2026 / 27</div>
+    </section>
+
+    <section class="intro-strip">
+      <div><strong>8.5</strong><span>CGPA</span></div>
+      <div><strong>500+</strong><span>STUDENTS TAUGHT</span></div>
+      <div><strong>95.3%</strong><span>SPAM MODEL ACCURACY</span></div>
+      <div><strong>2027</strong><span>GRADUATION</span></div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-label">01 / ABOUT ME</div>
+      <div class="about-content">
+        <h2>Building a bridge between<br><em>ideas and intelligence.</em></h2>
+        <p>
+          I'm pursuing B.Com in Computer Applications at Pratibha College
+          of Commerce and Computer Studies, SPPU. My interests lie in
+          machine learning, NLP, deep learning and building applications
+          powered by large language models.
+        </p>
+        <p>
+          Beyond technology, I founded and lead The Nritya House.
+          Managing people, teaching 500+ students and coordinating
+          creative projects have shaped how I approach teamwork,
+          communication and problem-solving.
+        </p>
+        <div class="about-note">
+          <span>CURRENTLY</span>
+          <p>Exploring practical AI/ML applications and growing as an AI engineer.</p>
         </div>
       </div>
     </section>
 
-    <!-- ========== OVERVIEW & STRUCTURED STACK ========== -->
-    <section id="overview" class="section reveal">
-      <div class="container">
-        <div class="overview-split">
-          <!-- Left: Summary -->
-          <div class="overview-summary">
-            <span class="mono-label">01 // OVERVIEW</span>
-            <h2>Summary &amp; Focus</h2>
-            <p>
-              I am an undergraduate pursuing <strong>B.Com (Computer Applications)</strong> at
-              Pratibha College of Commerce and Computer Studies, focused on Python, Machine Learning,
-              NLP, and Generative AI.
-            </p>
-            <p>
-              I have built an SMS spam classifier using Bag of Words, TF-IDF, and Logistic
-              Regression (95.3% accuracy), compared five classification models on the Titanic
-              dataset, and developed Streamlit LLM chatbots with LangChain and the Groq API.
-              Currently learning <strong>RAG</strong> and <strong>Agentic AI workflows</strong>.
-            </p>
-          </div>
+    <section class="section skills-section" id="skills">
+      <div class="section-label">02 / TECHNICAL FOUNDATION</div>
+      <div class="skills-heading">
+        <h2>Tools I use.<br><em>Things I build.</em></h2>
+        <p>A growing toolkit across software, machine learning and intelligent applications.</p>
+      </div>
 
-          <!-- Right: Structured Stack Table -->
-          <div class="card stack-panel">
-            <div class="stack-panel-head">
-              <span class="mono-label">02 // TECHNICAL SKILLS</span>
-              <h3>Tools &amp; Technologies</h3>
-            </div>
-
-            <div class="stack-rows">
-              <div class="stack-row">
-                <div class="stack-key">Languages</div>
-                <div class="pill-group">
-                  <span class="pill">Python (OOP, Data Structures)</span>
-                  <span class="pill">SQL (Basic)</span>
-                </div>
-              </div>
-
-              <div class="stack-row">
-                <div class="stack-key">ML &amp; NLP</div>
-                <div class="pill-group">
-                  <span class="pill">scikit-learn</span>
-                  <span class="pill">Logistic Regression</span>
-                  <span class="pill">SVM</span>
-                  <span class="pill">Decision Tree</span>
-                  <span class="pill">Random Forest</span>
-                  <span class="pill">KNN</span>
-                  <span class="pill">Bag of Words</span>
-                  <span class="pill">TF-IDF</span>
-                  <span class="pill">Text Preprocessing</span>
-                  <span class="pill">Accuracy / Precision / Recall / F1</span>
-                </div>
-              </div>
-
-              <div class="stack-row">
-                <div class="stack-key">Data &amp; Visualisation</div>
-                <div class="pill-group">
-                  <span class="pill">Pandas</span>
-                  <span class="pill">NumPy</span>
-                  <span class="pill">Matplotlib</span>
-                  <span class="pill">Data Cleaning</span>
-                  <span class="pill">Exploratory Data Analysis</span>
-                </div>
-              </div>
-
-              <div class="stack-row">
-                <div class="stack-key">Generative AI</div>
-                <div class="pill-group">
-                  <span class="pill">LLM APIs (Groq)</span>
-                  <span class="pill">LangChain</span>
-                  <span class="pill">Prompt Engineering</span>
-                  <span class="pill">Conditional Chains</span>
-                  <span class="pill">Streamlit</span>
-                </div>
-              </div>
-
-              <div class="stack-row">
-                <div class="stack-key">Deep Learning</div>
-                <div class="pill-group">
-                  <span class="pill">TensorFlow</span>
-                  <span class="pill">Keras (Basic, CNN Image Classification)</span>
-                </div>
-              </div>
-
-              <div class="stack-row">
-                <div class="stack-key">Tools &amp; Web</div>
-                <div class="pill-group">
-                  <span class="pill">Git (Basic)</span>
-                  <span class="pill">Jupyter Notebook</span>
-                  <span class="pill">VS Code</span>
-                  <span class="pill">HTML</span>
-                  <span class="pill">CSS</span>
-                  <span class="pill pill-active">Learning: RAG</span>
-                  <span class="pill pill-active">Learning: Agentic AI Workflows</span>
-                </div>
-              </div>
+      <div class="skills-content">
+        <div class="skill-chart">
+          <div class="donut">
+            <div class="donut-center">
+              <strong>06</strong>
+              <span>PROJECTS</span>
             </div>
           </div>
+          <div class="chart-caption">PROJECT PORTFOLIO</div>
+        </div>
+
+        <div class="chart-legend">
+          <div class="legend-item">
+            <span class="legend-dot ai-dot"></span>
+            <div>
+              <h3>AI / MACHINE LEARNING</h3>
+              <p>Spam detection, image classification, Titanic prediction and NLP.</p>
+            </div>
+            <strong>04</strong>
+          </div>
+          <div class="legend-item">
+            <span class="legend-dot web-dot"></span>
+            <div>
+              <h3>WEB DEVELOPMENT</h3>
+              <p>Pet adoption website and The Nritya House website.</p>
+            </div>
+            <strong>02</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="toolkit">
+        <div>
+          <span>PROGRAMMING</span>
+          <p>Python · SQL · C++ (Basic) · JavaScript (Basic)</p>
+        </div>
+        <div>
+          <span>ML & DATA</span>
+          <p>Scikit-learn · Pandas · NumPy · Matplotlib · NLP</p>
+        </div>
+        <div>
+          <span>DEEP LEARNING</span>
+          <p>TensorFlow · Keras · CNN · Image Classification</p>
+        </div>
+        <div>
+          <span>GENERATIVE AI</span>
+          <p>LLM APIs · Groq · LangChain · Prompt Engineering · Streamlit</p>
+        </div>
+        <div>
+          <span>TOOLS</span>
+          <p>Git · GitHub · Jupyter Notebook · VS Code</p>
+        </div>
+        <div>
+          <span>EXPLORING</span>
+          <p>RAG · Vector Databases · Agentic AI Workflows</p>
         </div>
       </div>
     </section>
 
-    <!-- ========== PROJECTS ========== -->
-    <section id="projects" class="section reveal">
-      <div class="container">
-        <div class="section-head-flex">
+    <section class="section projects-section" id="work">
+      <div class="section-label">03 / SELECTED WORK</div>
+      <div class="projects-heading">
+        <h2>Less talking.<br><em>More building.</em></h2>
+        <span>PROJECTS / 2026</span>
+      </div>
+
+      <a class="project-row" href="https://github.com/AnushkaDahibhate09" target="_blank" rel="noopener">
+        <span class="project-number">01</span>
+        <div class="project-info">
+          <h3>SMS Spam Detection</h3>
+          <p>Text preprocessing · TF-IDF · Logistic Regression · NLP</p>
+        </div>
+        <span class="project-result">95.3% ACCURACY</span>
+        <span class="project-arrow">↗</span>
+      </a>
+
+      <a class="project-row" href="https://github.com/AnushkaDahibhate09" target="_blank" rel="noopener">
+        <span class="project-number">02</span>
+        <div class="project-info">
+          <h3>LLM Chatbots & Conditional Routing</h3>
+          <p>Groq API · LangChain · Prompt Engineering · Streamlit</p>
+        </div>
+        <span class="project-result">GENAI</span>
+        <span class="project-arrow">↗</span>
+      </a>
+
+      <a class="project-row" href="https://github.com/AnushkaDahibhate09" target="_blank" rel="noopener">
+        <span class="project-number">03</span>
+        <div class="project-info">
+          <h3>Cat vs Dog Image Classification</h3>
+          <p>TensorFlow · Keras · Deep Learning</p>
+        </div>
+        <span class="project-result">CNN</span>
+        <span class="project-arrow">↗</span>
+      </a>
+
+      <a class="project-row" href="https://github.com/AnushkaDahibhate09" target="_blank" rel="noopener">
+        <span class="project-number">04</span>
+        <div class="project-info">
+          <h3>Titanic Survival Prediction</h3>
+          <p>Python · Pandas · Scikit-learn · Model Evaluation</p>
+        </div>
+        <span class="project-result">MACHINE LEARNING</span>
+        <span class="project-arrow">↗</span>
+      </a>
+
+      <a class="project-row" href="https://github.com/AnushkaDahibhate09" target="_blank" rel="noopener">
+        <span class="project-number">05</span>
+        <div class="project-info">
+          <h3>Pet Adoption Website</h3>
+          <p>HTML · CSS · Python</p>
+        </div>
+        <span class="project-result">WEB</span>
+        <span class="project-arrow">↗</span>
+      </a>
+
+      <a class="project-row" href="https://github.com/AnushkaDahibhate09" target="_blank" rel="noopener">
+        <span class="project-number">06</span>
+        <div class="project-info">
+          <h3>The Nritya House Website</h3>
+          <p>HTML · CSS · Python</p>
+        </div>
+        <span class="project-result">WEB</span>
+        <span class="project-arrow">↗</span>
+      </a>
+    </section>
+
+    <section class="section experience-section" id="experience">
+      <div class="section-label">04 / EXPERIENCE & EDUCATION</div>
+      <h2>Learning by doing.<br><em>Growing with purpose.</em></h2>
+
+      <div class="timeline">
+        <div class="timeline-entry">
+          <span class="timeline-date">2026 — PRESENT</span>
           <div>
-            <span class="mono-label">03 // ENGINEERING WORK</span>
-            <h2>Projects</h2>
-          </div>
-
-          <div class="filter-bar" role="group" aria-label="Filter projects by category">
-            <button class="filter-btn active" data-filter="all">All (6)</button>
-            <button class="filter-btn" data-filter="genai">GenAI</button>
-            <button class="filter-btn" data-filter="ml">ML &amp; NLP</button>
-            <button class="filter-btn" data-filter="web">Web &amp; Python</button>
+            <h3>AI/ML Intern</h3>
+            <p class="timeline-place">ThinkBuild</p>
+            <p>Working through task-based technical assignments and developing practical experience in the AI/ML domain.</p>
           </div>
         </div>
-
-        <div class="projects-grid">
-          <!-- Featured 1: LLM Chatbots (with Routing Flow Diagram) -->
-          <article class="card project-card project-featured" data-category="genai">
-            <div class="project-top">
-              <span class="mono-label">GENERATIVE AI · STREAMLIT</span>
-              <span class="badge">Flagship</span>
-            </div>
-            <h3>LLM Chatbots with Conditional Routing</h3>
-
-            <!-- Pure CSS Architecture Flow Diagram -->
-            <div class="pipeline-flow" aria-label="Conditional chain architecture">
-              <span class="node">User Query</span>
-              <span class="arrow">→</span>
-              <span class="node node-accent">LangChain Classifier</span>
-              <span class="arrow">→</span>
-              <span class="node">Account / Technical Chain</span>
-              <span class="arrow">→</span>
-              <span class="node">Groq LLM UI</span>
-            </div>
-
-            <ul class="bullet-list">
-              <li>Built an LLM-based chatbot using the Groq API and LangChain models, controlled with system prompts.</li>
-              <li>Implemented a <strong>conditional chain</strong> that classifies a user's problem as an account issue or a technical issue and returns tailored troubleshooting guidance.</li>
-              <li>Built a Streamlit user interface for the chatbot; also built a simple LLM-based Q&amp;A chatbot with the same stack.</li>
-            </ul>
-            <div class="pill-group">
-              <span class="pill">Python</span>
-              <span class="pill">LangChain</span>
-              <span class="pill">Groq API</span>
-              <span class="pill">Streamlit</span>
-            </div>
-          </article>
-
-          <!-- Featured 2: SMS Spam Detection (with Metric Bars) -->
-          <article class="card project-card project-featured" data-category="ml">
-            <div class="project-top">
-              <span class="mono-label">NLP · BINARY CLASSIFICATION</span>
-              <span class="badge badge-teal">95.3% Accuracy</span>
-            </div>
-            <h3>SMS Spam Detection</h3>
-
-            <!-- Visual Metric Bars -->
-            <div class="eval-bars">
-              <div class="eval-item">
-                <div class="eval-label"><span>Accuracy</span><strong>95.3%</strong></div>
-                <div class="bar-track"><div class="bar-fill" style="width: 95.3%;"></div></div>
-              </div>
-              <div class="eval-item">
-                <div class="eval-label"><span>Precision</span><strong>100%</strong></div>
-                <div class="bar-track"><div class="bar-fill" style="width: 100%;"></div></div>
-              </div>
-              <div class="eval-item">
-                <div class="eval-label"><span>Recall</span><strong>65.1%</strong></div>
-                <div class="bar-track"><div class="bar-fill" style="width: 65.1%;"></div></div>
-              </div>
-              <div class="eval-item">
-                <div class="eval-label"><span>F1 Score</span><strong>0.79</strong></div>
-                <div class="bar-track"><div class="bar-fill" style="width: 79%;"></div></div>
-              </div>
-            </div>
-
-            <ul class="bullet-list">
-              <li>Built a binary text classifier on the SMS Spam Collection dataset; cleaned text and extracted features using Bag of Words and TF-IDF.</li>
-              <li>Trained and evaluated a Logistic Regression model across accuracy, precision, recall, and F1 score.</li>
-            </ul>
-            <div class="pill-group">
-              <span class="pill">Python</span>
-              <span class="pill">Pandas</span>
-              <span class="pill">scikit-learn</span>
-              <span class="pill">Logistic Regression</span>
-            </div>
-          </article>
-
-          <!-- 3: Titanic Survival Prediction -->
-          <article class="card project-card" data-category="ml">
-            <div class="project-top">
-              <span class="mono-label">SUPERVISED ML · BENCHMARK</span>
-              <span class="badge">5 Models</span>
-            </div>
-            <h3>Titanic Survival Prediction</h3>
-            <ul class="bullet-list">
-              <li>Cleaned dataset and prepared structured features with Pandas and NumPy.</li>
-              <li>Trained and compared <strong>Logistic Regression, SVM, Decision Tree, Random Forest, and KNN</strong> models.</li>
-            </ul>
-            <div class="pill-group">
-              <span class="pill">Python</span>
-              <span class="pill">Pandas</span>
-              <span class="pill">NumPy</span>
-              <span class="pill">scikit-learn</span>
-            </div>
-          </article>
-
-          <!-- 4: Restaurant Review Text Analysis -->
-          <article class="card project-card" data-category="ml">
-            <div class="project-top">
-              <span class="mono-label">NLP · DATA VISUALISATION</span>
-              <span class="badge">Bag of Words</span>
-            </div>
-            <h3>Restaurant Review Text Analysis</h3>
-            <ul class="bullet-list">
-              <li>Applied text preprocessing and represented restaurant reviews as Bag of Words features to learn NLP text representation.</li>
-              <li>Visualised the <strong>10 most frequent words</strong> in the reviews using Matplotlib.</li>
-            </ul>
-            <div class="pill-group">
-              <span class="pill">Python</span>
-              <span class="pill">Pandas</span>
-              <span class="pill">Matplotlib</span>
-            </div>
-          </article>
-
-          <!-- 5: Websites -->
-          <article class="card project-card" data-category="web">
-            <div class="project-top">
-              <span class="mono-label">WEB DEVELOPMENT</span>
-            </div>
-            <h3>Pet Adoption &amp; The Nritya House Websites</h3>
-            <ul class="bullet-list">
-              <li>Built two websites: a pet adoption site and the website for The Nritya House, a dance and fitness initiative.</li>
-            </ul>
-            <div class="pill-group">
-              <span class="pill">Python</span>
-              <span class="pill">HTML</span>
-              <span class="pill">CSS</span>
-            </div>
-          </article>
-
-          <!-- 6: Magic Eight Ball -->
-          <article class="card project-card" data-category="web">
-            <div class="project-top">
-              <span class="mono-label">PYTHON FUNDAMENTALS</span>
-            </div>
-            <h3>Magic Eight Ball Game</h3>
-            <ul class="bullet-list">
-              <li>Built an interactive Magic Eight Ball game in Python that answers a user's question.</li>
-            </ul>
-            <div class="pill-group">
-              <span class="pill">Python</span>
-            </div>
-          </article>
-        </div>
-
-        <div class="github-callout">
-          <span>GitHub</span>
-          <a href="https://github.com/AnushkaDahibhate09" target="_blank" rel="noreferrer">
-            View @AnushkaDahibhate09 →
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== SIDE-BY-SIDE EXPERIENCE & EDUCATION LEDGER ========== -->
-    <section id="background" class="section reveal">
-      <div class="container">
-        <div class="dual-ledger">
-          <!-- Left Column: Experience -->
+        <div class="timeline-entry">
+          <span class="timeline-date">2025 — PRESENT</span>
           <div>
-            <span class="mono-label">04 // WORK &amp; LEADERSHIP</span>
-            <h2 class="ledger-title">Experience</h2>
-
-            <div class="ledger-list">
-              <article class="card ledger-card">
-                <div class="ledger-head">
-                  <div>
-                    <h3>Campus Representative Intern</h3>
-                    <p class="muted">Quillance Infotech Pvt. Ltd.</p>
-                  </div>
-                  <span class="date-tag">Nov 2026</span>
-                </div>
-              </article>
-
-              <article class="card ledger-card">
-                <div class="ledger-head">
-                  <div>
-                    <h3>Founder &amp; Choreographer</h3>
-                    <p class="muted">The Nritya House · Pune</p>
-                  </div>
-                  <span class="date-tag">2025 – Present</span>
-                </div>
-                <ul class="bullet-list">
-                  <li>Founded and run a dance and fitness initiative; taught <strong>500+ students</strong> over 1.5 years.</li>
-                  <li>Manage class schedules, participant coordination, promotions, and daily operations.</li>
-                </ul>
-              </article>
-
-              <article class="card ledger-card">
-                <div class="ledger-head">
-                  <div>
-                    <h3>Social Media Executive Intern</h3>
-                    <p class="muted">Internship</p>
-                  </div>
-                  <span class="date-tag">2023</span>
-                </div>
-              </article>
-            </div>
+            <h3>Founder & Choreographer</h3>
+            <p class="timeline-place">The Nritya House</p>
+            <p>Founded and manage a dance initiative, taught 500+ students and coordinate creative programs and operations.</p>
           </div>
-
-          <!-- Right Column: Education -->
+        </div>
+        <div class="timeline-entry">
+          <span class="timeline-date">2023</span>
           <div>
-            <span class="mono-label">05 // ACADEMICS</span>
-            <h2 class="ledger-title">Education</h2>
-
-            <div class="ledger-list">
-              <article class="card ledger-card">
-                <div class="ledger-head">
-                  <div>
-                    <h3>B.Com (Computer Applications)</h3>
-                    <p class="muted">Pratibha College of Commerce and Computer Studies · Pune University</p>
-                  </div>
-                  <span class="date-tag">Expected 2027</span>
-                </div>
-                <p class="score-pill">Grade: 8.5 / 10</p>
-              </article>
-
-              <article class="card ledger-card">
-                <div class="ledger-head">
-                  <div>
-                    <h3>12th (HSC, Maharashtra State Board)</h3>
-                    <p class="muted">Pratibha College of Commerce and Computer Studies</p>
-                  </div>
-                  <span class="date-tag">2024</span>
-                </div>
-                <p class="score-pill">86.0%</p>
-              </article>
-
-              <article class="card ledger-card">
-                <div class="ledger-head">
-                  <div>
-                    <h3>10th</h3>
-                    <p class="muted">New Pune Public School</p>
-                  </div>
-                  <span class="date-tag">2022</span>
-                </div>
-                <p class="score-pill">89.0%</p>
-              </article>
-            </div>
+            <h3>Social Media Executive Intern</h3>
+            <p class="timeline-place">Swarakruti Music Academy</p>
+            <p>Supported social media content, promotions and audience communication.</p>
+          </div>
+        </div>
+        <div class="timeline-entry">
+          <span class="timeline-date">2024 — 2027</span>
+          <div>
+            <h3>B.Com — Computer Applications</h3>
+            <p class="timeline-place">Pratibha College · SPPU</p>
+            <p>CGPA: 8.5 / 10 · Expected graduation: 2027</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ========== TRAINING & ACHIEVEMENTS ========== -->
-    <section id="achievements" class="section reveal">
-      <div class="container">
-        <span class="mono-label">06 // CREDENTIALS</span>
-        <h2 class="ledger-title">Training &amp; Achievements</h2>
-
-        <div class="cred-grid">
-          <div class="card cred-card">
-            <span class="mono-label">TRAINING</span>
-            <h3>Generative AI &amp; Agentic AI Course</h3>
-            <p class="muted">MindlyftAI · Ongoing</p>
-          </div>
-          <div class="card cred-card">
-            <span class="mono-label">CERTIFICATION</span>
-            <h3>Python (Basic) Certification</h3>
-            <p class="muted">Verified Fundamentals</p>
-          </div>
-          <div class="card cred-card">
-            <span class="mono-label">AWARD · 2026</span>
-            <h3>Best Event Manager of the Year</h3>
-            <p class="muted">NIEM (2026)</p>
-          </div>
-          <div class="card cred-card">
-            <span class="mono-label">LEADERSHIP · 2025</span>
-            <h3>Lead Choreographer</h3>
-            <p class="muted">Firodiya 2025</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== CONTACT ========== -->
-    <section id="contact" class="section reveal">
-      <div class="container">
-        <div class="card contact-band">
-          <div class="contact-info">
-            <span class="mono-label">07 // CONTACT</span>
-            <h2>Let's Connect</h2>
-            <p class="muted">
-              Available for AI / ML, Data Science, and Python internships in Pune or remote.
-            </p>
-
-            <div class="contact-tiles">
-              <a href="mailto:anushkadahibhate01@gmail.com" class="contact-tile">
-                <span class="mono-label">EMAIL</span>
-                <strong>anushkadahibhate01@gmail.com</strong>
-              </a>
-              <a href="tel:+919665891196" class="contact-tile">
-                <span class="mono-label">PHONE</span>
-                <strong>+91 9665891196</strong>
-              </a>
-              <a href="https://www.linkedin.com/in/anushka-dahibhate-76664b43b" target="_blank" rel="noreferrer" class="contact-tile">
-                <span class="mono-label">LINKEDIN</span>
-                <strong>linkedin.com/in/anushka-dahibhate-76664b43b</strong>
-              </a>
-              <a href="https://github.com/AnushkaDahibhate09" target="_blank" rel="noreferrer" class="contact-tile">
-                <span class="mono-label">GITHUB</span>
-                <strong>github.com/AnushkaDahibhate09</strong>
-              </a>
-            </div>
-          </div>
-
-          <form id="contactForm" class="contact-form" novalidate>
-            <div class="field">
-              <label for="name">Full Name</label>
-              <input type="text" id="name" name="name" placeholder="Your name" required />
-            </div>
-            <div class="field">
-              <label for="email">Email Address</label>
-              <input type="email" id="email" name="email" placeholder="you@example.com" required />
-            </div>
-            <div class="field">
-              <label for="message">Message</label>
-              <textarea id="message" name="message" rows="4" placeholder="Internship role, project discussion, or feedback..." required></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary">Compose Email</button>
-            <p id="formStatus" class="form-status" aria-live="polite"></p>
-          </form>
-        </div>
+    <section class="section contact-section" id="contact">
+      <div class="section-label">05 / YOUR TURN</div>
+      <p class="contact-kicker">HAVE AN IDEA OR OPPORTUNITY?</p>
+      <h2>Let's make<br><em>something meaningful.</em></h2>
+      <a class="email-address" href="mailto:anushkadahibhate01@gmail.com">
+        anushkadahibhate01@gmail.com ↗
+      </a>
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/anushka-dahibhate-76664b43b/" target="_blank" rel="noopener">LINKEDIN ↗</a>
+        <a href="https://github.com/AnushkaDahibhate09" target="_blank" rel="noopener">GITHUB ↗</a>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <p>© 2026 Anushka Avinash Dahibhate · Pune, Maharashtra</p>
-      <div class="footer-links">
-        <a href="#top">Back to Top ↑</a>
-        <a href="https://www.linkedin.com/in/anushka-dahibhate-76664b43b" target="_blank" rel="noreferrer">LinkedIn</a>
-        <a href="https://github.com/AnushkaDahibhate09" target="_blank" rel="noreferrer">GitHub</a>
-      </div>
-    </div>
+  <footer>
+    <span>ANUSHKA DAHIBHATE © 2026</span>
+    <span>BUILT WITH CURIOSITY & CODE.</span>
+    <a href="#">BACK TO TOP ↑</a>
   </footer>
 
   <script src="script.js"></script>
 </body>
-</html> 
+</html>
